@@ -17,12 +17,9 @@ Three takeaways
 2	"Average customer spend" is misleading.	Mean spend (₹33,522) is 2.8× the median (₹12,091). Half of converted customers bought exactly once (median ₹4,598)
 3	A 2.6% cluster driving 30% of revenue looks anomalous, not loyal.	262 customers ordered every 2–3 days for three straight months — not organic retail behavior. Flagged for ops/fraud review rather than folded into "best customers."
 
-Recommendation
-- notebooks/customer_overview.ipynb
-- notebooks/rfm_distributions.ipynb
-- notebooks/customer_segment_definitions.ipynb
-
-
 Run targeted campaigns against the four defined segments this quarter, early access for Champions, cross-sell for Loyal/Core Repeat, a win-back offer for At-Risk Repeat, and a second-purchase incentive for One-Time Buyers, the single highest-leverage lever given its size. Hold the Hyper-Frequency cluster and the 15.6% who've never converted out of marketing spend until ops/fraud review and an activation plan, respectively, are in place.
 
 # Detailed Reports 
+notebooks/01_exploration.ipynb
+notebooks/02_rfm_features.ipynb
+notebooks/03_rfm_segments.ipynb
