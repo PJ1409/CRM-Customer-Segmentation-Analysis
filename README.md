@@ -13,8 +13,8 @@ Marketing wanted to know who our best customers are and how to split a limited q
 | **Headline finding** | Top 27% of customers (by segment) drive **~48% of revenue** |
 | **Stack** | Python · pandas · SQLAlchemy · psycopg2 · PostgreSQL · matplotlib · Jupyter |
 
-The Result!
-[alt text](<Customer Segments.png>)
+## The Result
+<img width="940" height="510" alt="Customer Segments" src="https://github.com/user-attachments/assets/42ef6ea6-d2aa-4a90-94af-fa006241f814" />
 
 A 2.6% cluster ordering every 2–3 days for three straight months looks like it's driving 30% of
 revenue — but it reads more like a fraud/data-quality issue than a segment worth rewarding. It's
