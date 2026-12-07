@@ -20,6 +20,6 @@ Three takeaways
 Run targeted campaigns against the four defined segments this quarter, early access for Champions, cross-sell for Loyal/Core Repeat, a win-back offer for At-Risk Repeat, and a second-purchase incentive for One-Time Buyers, the single highest-leverage lever given its size. Hold the Hyper-Frequency cluster and the 15.6% who've never converted out of marketing spend until ops/fraud review and an activation plan, respectively, are in place.
 
 # Detailed Reports 
-notebooks/01_exploration.ipynb
-notebooks/02_rfm_features.ipynb
-notebooks/03_rfm_segments.ipynb
+- [Customer Overview](findings/01_customer_overview.md)
+- [RFM Distributions](findings/02_rfm_distributions.md)
+- [Customer Segment Definitions](findings/03_segment_definations.md)
