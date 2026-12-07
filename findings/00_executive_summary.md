@@ -1,6 +1,9 @@
 # EXECUTIVE SUMMARY
 
-Segments at a glance
+Marketing wanted to know who our best customers are and how to target them with limited campaign budget this quarter. Working from the ecom production database (10,000 customers, ~40,000 orders, Mar 16 – Jun 14 2026), I built Recency/Frequency/Monetary (RFM) features per customer and turned them into four campaign-ready segments plus two flagged populations worth knowing about.
+
+segments at a glance
+
 Segment	% of customers	% of revenue	Campaign angle
 Champions	11.0%	27.6%	Early access / loyalty tier
 Loyal / Core Repeat	15.9%	20.6%	Cross-sell, nudge toward Champion
