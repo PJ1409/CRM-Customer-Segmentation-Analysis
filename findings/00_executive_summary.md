@@ -1,6 +1,7 @@
 # EXECUTIVE SUMMARY
 
 Segments at a glance
+
 Segment	% of customers	% of revenue	Campaign angle
 Champions	11.0%	27.6%	Early access / loyalty tier
 Loyal / Core Repeat	15.9%	20.6%	Cross-sell, nudge toward Champion
