@@ -1,5 +1,7 @@
 ## RFM Customer Segmentation
 
+Author : Pallavi Jagare
+
 Marketing wanted to know who our best customers are and how to split a limited quarterly campaign budget across them. Starting from a production e-commerce Postgres database, I engineered Recency/Frequency/Monetary (RFM) features per customer, scored them with quantile bins, and defined four actionable customer segments — each with a size, a revenue contribution, and a specific campaign recommendation.
 
 ## At a glance
